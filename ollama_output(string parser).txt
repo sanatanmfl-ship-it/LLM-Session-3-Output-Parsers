@@ -1,0 +1,112 @@
+Output 1 -
+Enter your favorite destination: ireland
+Enter the number of travel days: 6
+Enter travel style (Economy / Business / Luxury): Economy
+
+--- YOUR TRAVEL PLAN ---
+### Trip Title: Emerald Isle Adventure
+
+#### Day 1: Arrival in Dublin
+
+**Morning:**  
+- 8:00 AM: Arrive at Dublin Airport and transfer to your hotel.  
+- 10:00 AM: Check into your hotel and freshen up.  
+- 11:00 AM: Enjoy a leisurely breakfast at your hotel.
+
+**Afternoon:**  
+- 12:00 PM: Visit the Guinness Storehouse, where you can learn about the history of Guinness and enjoy a pint of Guinness.
+- 2:00 PM: Explore Temple Bar, Dublin’s vibrant nightlife district, and enjoy some street food.
+
+**Evening:**  
+- 6:00 PM: Head to the Phoenix Park for a stroll and perhaps a spot of people-watching.
+- 8:00 PM: Enjoy dinner at a local pub, sampling traditional Irish dishes.
+
+**Night:**  
+- 9:00 PM: Take a stroll through Dublin’s historic neighborhoods, such as St. Stephen’s Green, before heading to bed.
+
+#### Day 2: Dublin City Tour
+
+**Morning:**  
+- 9:00 AM: Visit the Dublin Castle, a former royal residence and now a museum.
+- 11:00 AM: Explore the National Museum of Ireland, which houses a vast collection of Irish history and culture.
+
+**Afternoon:**  
+- 12:00 PM: Take a boat tour of the River Liffey, enjoying the sights of Dublin’s historic buildings.
+- 2:00 PM: Visit the Dublin Writers Museum, dedicated to Irish writers and poets.
+
+**Evening:**  
+- 6:00 PM: Enjoy a traditional Irish music session at a local pub.
+- 8:00 PM: Have dinner at a cozy Irish pub, sampling local specialties.
+
+**Night:**  
+- 9:00 PM: Explore the vibrant nightlife of Temple Bar, Dublin’s famous nightlife district.
+
+#### Day 3: Cliffs of Moher and Doolin
+
+**Morning:**  
+- 8:00 AM: Head to the Cliffs of Moher, a UNESCO World Heritage Site, for breathtaking views and a walk along the cliffs.
+- 11:00 AM: Visit the nearby village of Doolin, known for its traditional Irish music scene.
+
+**Afternoon:**  
+- 12:00 PM: Enjoy a traditional Irish lunch in Doolin.
+- 2:00 PM: Take a short drive to the nearby village of Lahinch, known for its beautiful beaches and seafood.
+
+**Evening:**  
+- 6:00 PM: Attend a traditional Irish music session in Doolin.
+- 8:00 PM: Have dinner at a local restaurant, enjoying a traditional Irish meal.
+
+**Night:**  
+- 9:00 PM: Return to Dublin for a nightcap at a local pub.
+
+#### Day 4: Galway City
+
+**Morning:**  
+- 9:00 AM: Visit the Galway Cathedral, a beautiful example of Gothic architecture.
+- 11:00 AM: Explore the Galway Arts Centre, which hosts various art exhibitions and events.
+
+**Afternoon:**  
+- 12:00 PM: Take a walking tour of Galway’s historic city center, including the Galway Cathedral and the Galway City Museum.
+- 2:00 PM: Visit the Galway Botanic Gardens, a tranquil oasis in the heart of the city.
+
+**Evening:**  
+- 6:00 PM: Enjoy a traditional Irish dinner at a local restaurant.
+- 8:00 PM: Attend a traditional Irish music session at a local pub.
+
+**Night:**  
+- 9:00 PM: Explore the vibrant nightlife of Galway, including the city’s pubs and music venues.
+
+#### Day 5: Connemara and Aran Islands
+
+**Morning:**  
+- 8:00 AM: Head to the Connemara region, known for its stunning landscapes and rugged beauty.
+- 11:00 AM: Visit the Clifden area, including the Clifden Hotel and the Clifden Railway.
+
+**Afternoon:**  
+- 12:00 PM: Take a boat trip to the Aran Islands, where you can explore the islands and enjoy stunning coastal views.
+- 2:00 PM: Return to the mainland and visit the village of Oughterard, known for its traditional Irish pubs and shops.
+
+**Evening:**  
+- 6:00 PM: Enjoy a traditional Irish dinner at a local restaurant.
+- 8:00 PM: Attend a traditional Irish music session at a local pub.
+
+**Night:**  
+- 9:00 PM: Relax and unwind in your hotel.
+
+#### Day 6: Departure from Dublin
+
+**Morning:**  
+- 8:00 AM: Check out of your hotel and transfer to Dublin Airport.
+- 10:00 AM: Depart from Dublin Airport.
+
+### Budget Tip:
+- **Transportation:** Use public transportation and local buses for most of your travel within Ireland. This is often cheaper than taxis or private transfers.
+- **Accommodation:** Stay in budget-friendly hotels or hostels. Look for deals and discounts on booking platforms like Booking.com or Airbnb.
+- **Food:** Try street food, local pubs, and budget-friendly restaurants. Avoid tourist traps and opt for local eateries for a more authentic experience.
+- **Activities:** Many activities and attractions offer discounts for groups or during off-peak seasons. Check for any available deals or promotions.
+
+Enjoy your trip to Ireland!
+
+--- RESULT TYPE ---
+<class 'langchain_core.messages.base.TextAccessor'>
+
+

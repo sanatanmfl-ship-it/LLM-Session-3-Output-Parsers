@@ -1,0 +1,48 @@
+Enter your favorite travel destination: Tokyo
+Enter the number of days you wish to travel: 5
+Enter your travel style (Economy / Business / Luxury): Economy
+
+--- YOUR TRAVEL PLAN ---
+{'trip_title': 'Affordable Tokyo: Essential Sights on a Budget', 'destination': 'Tokyo', 'total_days': 5, 'travel_style': 'Economy', 'itinerary': [{'day': 1, 'morning': 'Arrive in Tokyo, drop luggage at your hostel or budget hotel, and pick up a reloadable Suica or Pasmo transit card.', 'afternoon': 'Explore historic Asakusa, wander through the Nakamise-dori shopping street, and visit Senso-ji Temple (free entry).', 'evening': 'Stroll along the Sumida River promenade to enjoy views of the Tokyo Skytree illuminated at night without paying for the observation deck.', 'night': 'Grab an affordable bowl of piping-hot tonkotsu ramen at a local counter-service noodle shop in Asakusa.'}, {'day': 2, 'morning': 'Walk through the serene forest pathways to Meiji Jingu Shrine (free entry) early in the morning before crowds arrive.', 'afternoon': 'Experience youth culture and street fashion along Takeshita Street in Harajuku, followed by a walk down omotesando.', 'evening': 'Head to Shibuya to cross the world-famous Shibuya Scramble Crossing and take a photo with the Hachiko statue.', 'night': 'Enjoy budget-friendly skewers (yakitori) in the atmospheric alleyways of Omoide Yokocho (Memory Lane) near Shinjuku.'}, {'day': 3, 'morning': 'Wander through the Imperial Palace East Gardens (free admission) to see the historic stone walls and traditional Japanese landscaping.', 'afternoon': 'Take the train to Akihabara Electric Town to browse multi-level electronics shops, retro video game stores, and anime hobby shops.', 'evening': 'Explore the bustling open-air market stalls of Ameyoko Shopping Street in Ueno.', 'night': 'Sample cheap street bites such as takoyaki (octopus balls) and gyoza around Ueno Station.'}, {'day': 4, 'morning': 'Visit the Tsukiji Outer Market to sample affordable fresh seafood skewers, tamagoyaki (rolled omelet), and onigiri.', 'afternoon': 'Ride the scenic Yurikamome monorail line to the Odaiba waterfront area to see the life-sized Unicorn Gundam statue.', 'evening': 'Catch the sunset overlooking Tokyo Bay and the iconic Rainbow Bridge from Odaiba Seaside Park.', 'night': 'Dine on budget-friendly conveyor-belt sushi (kaitenzushi) in a nearby mall food hall.'}, {'day': 5, 'morning': 'Head up to the Tokyo Metropolitan Government Building observation deck in Shinjuku for stunning 360-degree city views (free admission).', 'afternoon': 'Hunt for cheap souvenirs, Japanese snacks, and stationery at a multi-story Don Quijote discount store or a 100-yen shop like Daiso.', 'evening': 'Take a relaxing final stroll through Inokashira Park or Shinjuku Central Park.', 'night': 'Treat yourself to a legendary Japanese convenience store feast (7-Eleven, Lawson, or FamilyMart) before your departure.'}], 'budget_tip': "Skip expensive observation decks like Tokyo Skytree or Tokyo Tower; the Tokyo Metropolitan Government Building in Shinjuku offers panoramic skyline views completely free of charge. For food, take full advantage of Japan's world-class convenience store meals (konbini) and budget chain restaurants like Yoshinoya, Matsuya, and Kura Sushi."}
+
+--- RESULT TYPE ---
+<class 'dict'>
+
+--- TRAVEL PLAN DETAILS ---
+Trip Title: Affordable Tokyo: Essential Sights on a Budget
+Destination: Tokyo
+Total Days: 5
+Travel Style: Economy
+Budget Tip: Skip expensive observation decks like Tokyo Skytree or Tokyo Tower; the Tokyo Metropolitan Government Building in Shinjuku offers panoramic skyline views completely free of charge. For food, take full advantage of Japan's world-class convenience store meals (konbini) and budget chain restaurants like Yoshinoya, Matsuya, and Kura Sushi.
+
+--- DAILY ITINERARY ---
+
+Day 1
+Morning: Arrive in Tokyo, drop luggage at your hostel or budget hotel, and pick up a reloadable Suica or Pasmo transit card.
+Afternoon: Explore historic Asakusa, wander through the Nakamise-dori shopping street, and visit Senso-ji Temple (free entry).
+Evening: Stroll along the Sumida River promenade to enjoy views of the Tokyo Skytree illuminated at night without paying for the observation deck.
+Night: Grab an affordable bowl of piping-hot tonkotsu ramen at a local counter-service noodle shop in Asakusa.
+
+Day 2
+Morning: Walk through the serene forest pathways to Meiji Jingu Shrine (free entry) early in the morning before crowds arrive.
+Afternoon: Experience youth culture and street fashion along Takeshita Street in Harajuku, followed by a walk down omotesando.
+Evening: Head to Shibuya to cross the world-famous Shibuya Scramble Crossing and take a photo with the Hachiko statue.
+Night: Enjoy budget-friendly skewers (yakitori) in the atmospheric alleyways of Omoide Yokocho (Memory Lane) near Shinjuku.
+
+Day 3
+Morning: Wander through the Imperial Palace East Gardens (free admission) to see the historic stone walls and traditional Japanese landscaping.
+Afternoon: Take the train to Akihabara Electric Town to browse multi-level electronics shops, retro video game stores, and anime hobby shops.
+Evening: Explore the bustling open-air market stalls of Ameyoko Shopping Street in Ueno.
+Night: Sample cheap street bites such as takoyaki (octopus balls) and gyoza around Ueno Station.
+
+Day 4
+Morning: Visit the Tsukiji Outer Market to sample affordable fresh seafood skewers, tamagoyaki (rolled omelet), and onigiri.
+Afternoon: Ride the scenic Yurikamome monorail line to the Odaiba waterfront area to see the life-sized Unicorn Gundam statue.
+Evening: Catch the sunset overlooking Tokyo Bay and the iconic Rainbow Bridge from Odaiba Seaside Park.
+Night: Dine on budget-friendly conveyor-belt sushi (kaitenzushi) in a nearby mall food hall.
+
+Day 5
+Morning: Head up to the Tokyo Metropolitan Government Building observation deck in Shinjuku for stunning 360-degree city views (free admission).
+Afternoon: Hunt for cheap souvenirs, Japanese snacks, and stationery at a multi-story Don Quijote discount store or a 100-yen shop like Daiso.
+Evening: Take a relaxing final stroll through Inokashira Park or Shinjuku Central Park.
+Night: Treat yourself to a legendary Japanese convenience store feast (7-Eleven, Lawson, or FamilyMart) before your departure.

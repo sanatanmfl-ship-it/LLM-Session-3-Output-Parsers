@@ -1,0 +1,70 @@
+Enter your favorite destination: England
+Enter the number of travel days: 9
+Enter travel style (Economy / Business / Luxury): Economy
+
+--- YOUR TRAVEL PLAN ---
+### Travel Plan Title: A Classic England Adventure
+
+#### Day 1: Arrival in London
+- **Morning:** Arrive in London and check into your hotel. Visit the nearby British Museum, which houses a vast collection of art and artifacts.
+- **Afternoon:** Explore the historic Covent Garden area, known for its street performers, restaurants, and shops.
+- **Evening:** Enjoy a traditional British pub meal at a cozy local pub.
+- **Night:** Relax in your hotel room, or if you're feeling adventurous, you could explore the nearby London Eye.
+
+#### Day 2: London
+- **Morning:** Take a morning tour of the iconic London Eye, followed by a visit to the Houses of Parliament and Big Ben.
+- **Afternoon:** Visit the Tower of London, including the Crown Jewels and the White Tower.
+- **Evening:** Enjoy a dinner at a traditional British restaurant, such as a fish and chips place.
+- **Night:** Reflect on your day and perhaps take a stroll through the nearby London Bridge area.
+
+#### Day 3: London
+- **Morning:** Visit the British Library, the largest library in the world.
+- **Afternoon:** Take a walk along the Thames River and visit the Tower of London.
+- **Evening:** Explore the West End, known for its theaters, shopping, and dining.
+- **Night:** Enjoy a night out at a West End theater or a live music venue.
+
+#### Day 4: London to Bath
+- **Morning:** Take a train to Bath, a city known for its Roman Baths and Georgian architecture.
+- **Afternoon:** Visit the Roman Baths and explore the nearby Abbey.
+- **Evening:** Enjoy a meal at a local restaurant in Bath.
+- **Night:** Relax and explore the city's historic streets.
+
+#### Day 5: Bath
+- **Morning:** Visit the Royal Crescent and the nearby Jane Austen's House.
+- **Afternoon:** Explore the city's parks and gardens, including the Royal Crescent Gardens.
+- **Evening:** Enjoy a traditional British pub meal.
+- **Night:** Reflect on your day and perhaps take a stroll through the city center.
+
+#### Day 6: Bath to Stonehenge
+- **Morning:** Take a train to Stonehenge, a prehistoric monument.
+- **Afternoon:** Visit Stonehenge and learn about its history and significance.
+- **Evening:** Return to Bath and enjoy a meal at a local restaurant.
+- **Night:** Relax and enjoy the city's nightlife.
+
+#### Day 7: Stonehenge to Oxford
+- **Morning:** Take a train to Oxford, a city known for its university and historic architecture.
+- **Afternoon:** Visit the Bodleian Library and the Ashmolean Museum.
+- **Evening:** Enjoy a meal at a local Oxford restaurant.
+- **Night:** Reflect on your day and perhaps take a stroll through the city.
+
+#### Day 8: Oxford
+- **Morning:** Explore the city's colleges and historic buildings.
+- **Afternoon:** Visit the University of Oxford's Botanic Garden.
+- **Evening:** Enjoy a traditional British pub meal.
+- **Night:** Relax and enjoy the city's nightlife.
+
+#### Day 9: Oxford to Departure
+- **Morning:** Visit the Oxford Botanic Garden and the nearby Magdalen Bridge.
+- **Afternoon:** Take a train back to London.
+- **Evening:** Enjoy a farewell dinner at a local restaurant.
+- **Night:** Check out of your hotel and head to the airport for your flight home.
+
+### Budget Tip:
+- **Transportation:** Use public transportation (buses, trains) for most of your travel within London and between cities. This is often cheaper and more environmentally friendly.
+- **Accommodation:** Stay in budget-friendly hotels or hostels. Look for deals and discounts on booking platforms like Booking.com or Airbnb.
+- **Food:** Try street food and local eateries for a more authentic experience. Avoid tourist traps and opt for local favorites.
+- **Activities:** Many activities and attractions offer discounts for off-peak times. Check for any available deals or discounts.
+- **Miscellaneous:** Use free Wi-Fi in public places and avoid buying unnecessary souvenirs.
+
+--- RESULT TYPE ---
+<class 'langchain_core.messages.base.TextAccessor'>

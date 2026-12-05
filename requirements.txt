@@ -1,0 +1,7 @@
+dotenv
+langchain-google-genai
+langchain-core
+langchain-ollama  # Direct Downloaded in device no API Transfer
+langchain-core
+langchain
+langchain-classic
